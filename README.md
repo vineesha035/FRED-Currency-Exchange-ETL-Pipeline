@@ -1,5 +1,3 @@
-# FRED_Currency_Exchange
-
 # **FRED Currency Exchange Processing System**
 This project automates the ingestion, transformation, and validation of currency exchange rate data from **FRED** using **Snowflake and Streamlit**. It ensures seamless data processing, integrity checks, and interactive financial data visualization.
 
@@ -48,6 +46,3 @@ This project automates the ingestion, transformation, and validation of currency
   - **Harmonized Data:** Ensures consistency with standardized timestamps and normalized currency rates.
   - **Analytics Data:** Enriched with volatility metrics and performance indicators.
 - These datasets are updated regularly via automated Snowflake tasks and integrated CI/CD pipelines.
----
-## **📌 Attestation**
-**WE CERTIFY THAT WE HAVE NOT USED ANY OTHER STUDENTS' WORK IN OUR ASSIGNMENT AND COMPLY WITH THE POLICIES OUTLINED IN THE STUDENT HANDBOOK.**
